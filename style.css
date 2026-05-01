@@ -1,0 +1,33 @@
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(3, 150px);
+    grid-template-rows: repeat(3, 150px);
+    justify-content: center;
+    align-content: center;
+}
+
+.grid-item {
+    height: 100%;
+    width: 100%;
+    border: 1px solid black;
+}
+
+.player1 {
+    background-color: lightblue;
+}
+
+.player2 {
+    background-color: lightcoral;
+}
+
+.winner {
+    display: none;
+}
